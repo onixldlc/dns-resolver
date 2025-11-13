@@ -1,4 +1,4 @@
-# dns resolver
+# dns-resolver
 this is a simple project that i use to learn the basic and fundamental of a dns request
 
 ### build
